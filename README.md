@@ -1,9 +1,6 @@
 # 안중범 (Jungbeom An)
 
-전자공학부 4학년 · 로봇 지능 연구실 [NuRI Lab (Neural Robot Intelligence Lab)](https://nurilab.jbnu.ac.kr/) 학부인턴
-
-로봇이 경험으로 학습하는 방법과 딥러닝 모델의 작동 원리에 관심이 있습니다.<br>
-좋은 결과가 나오면 의도한 이유로 나온 것인지 먼저 확인합니다.
+전자공학부 4학년 · 지능로봇 연구실 [NuRI Lab (Neural Robot Intelligence Lab)](https://nurilab.jbnu.ac.kr/) 학부인턴
 
 관심 분야: Robot Learning, Reinforcement Learning, Deep Learning Architectures
 
