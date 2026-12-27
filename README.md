@@ -48,7 +48,7 @@ AI 동료와의 음성 토론으로 협업 태도를 보는 채용 평가 서비
 
 | 기간 | 활동 |
 |---|---|
-| 2026.06 ~ 2026.12 | SKALA (SK AI Leader Academy) |
+| 2026.06 ~ 2026.12 | SKALA (SK AI Leader Academy) 4기, SK AX |
 | 2026.03 ~ | NuRI Lab 학부인턴 |
 | 2026.02 ~ 2026.06 | 데이터사이언스&AI 학술동아리 [JBIG](https://jbig.co.kr) 10기 운영진 |
 | 2025.09 ~ 2025.12 | JBIG 9기 |
